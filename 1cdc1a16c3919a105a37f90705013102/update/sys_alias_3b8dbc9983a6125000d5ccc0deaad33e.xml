@@ -2,6 +2,7 @@
     <sys_alias action="INSERT_OR_UPDATE">
         <configuration_template/>
         <connection_type>http_connection</connection_type>
+        <description/>
         <id>x_snc_ad.OpenAI</id>
         <is_internal>false</is_internal>
         <multiple_connections>false</multiple_connections>
@@ -22,4 +23,5 @@
         <sys_updated_on>2024-12-17 08:57:23</sys_updated_on>
         <type>credential</type>
     </sys_alias>
+    <sys_translated_text action="delete_multiple" query="documentkey=3b8dbc9983a6125000d5ccc0deaad33e"/>
 </record_update>

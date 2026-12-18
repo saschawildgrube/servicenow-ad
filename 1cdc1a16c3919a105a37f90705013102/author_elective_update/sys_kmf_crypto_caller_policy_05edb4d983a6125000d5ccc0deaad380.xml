@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_kmf_crypto_caller_policy">
+    <sys_kmf_crypto_caller_policy action="DELETE">
+        <active>true</active>
+        <approval_type/>
+        <check_script_hash>false</check_script_hash>
+        <crypto_module display_value="instance_level_glide_encrypter">401fa53c5b6220106cdba88ddc81c754</crypto_module>
+        <crypto_spec display_value="instance_level_glide_encrypter --- Symmetric Key Wrapping/Unwrapping">9e1f293c5b6220106cdba88ddc81c797</crypto_spec>
+        <granular_operation/>
+        <identity_group_alias/>
+        <impersonation>false</impersonation>
+        <instance_recipient/>
+        <owner>00dfd44b1b640a14a43dcb7b234bcbf2</owner>
+        <policy_name>AutoGen-scope-x_snc_ad-instance_level_glide_encrypter</policy_name>
+        <result>track</result>
+        <script_hash/>
+        <script_table/>
+        <signature_data/>
+        <specify_purpose>false</specify_purpose>
+        <sys_class_name>sys_kmf_crypto_caller_policy</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-12-17 08:58:36</sys_created_on>
+        <sys_id>05edb4d983a6125000d5ccc0deaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ArtificialDeveloper WORK IN PROGRESS" source="x_snc_ad">1cdc1a16c3919a105a37f90705013102</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</sys_scope>
+        <sys_update_name>sys_kmf_crypto_caller_policy_05edb4d983a6125000d5ccc0deaad380</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-12-17 08:58:36</sys_updated_on>
+        <target_role/>
+        <target_scope display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</target_scope>
+        <target_script/>
+        <type>3</type>
+        <used>false</used>
+    </sys_kmf_crypto_caller_policy>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</application>
+        <file_path/>
+        <instance_id>0e482098fb4443541feef633beefdc84</instance_id>
+        <instance_name>wildaustralia</instance_name>
+        <name>sys_kmf_crypto_caller_policy_05edb4d983a6125000d5ccc0deaad380</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_kmf_crypto_caller_policy">
+    <sys_kmf_crypto_caller_policy action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <approval_type/>
+        <check_script_hash>false</check_script_hash>
+        <crypto_module display_value="instance_level_glide_encrypter">401fa53c5b6220106cdba88ddc81c754</crypto_module>
+        <crypto_spec display_value="instance_level_glide_encrypter --- Symmetric Key Wrapping/Unwrapping">9e1f293c5b6220106cdba88ddc81c797</crypto_spec>
+        <granular_operation/>
+        <identity_group_alias/>
+        <impersonation>false</impersonation>
+        <instance_recipient/>
+        <owner>00dfd44b1b640a14a43dcb7b234bcbf2</owner>
+        <policy_name>AutoGen-scope-x_snc_ad-instance_level_glide_encrypter</policy_name>
+        <result>track</result>
+        <script_hash/>
+        <script_table/>
+        <signature_data/>
+        <specify_purpose>false</specify_purpose>
+        <sys_class_name>sys_kmf_crypto_caller_policy</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-12-17 08:58:36</sys_created_on>
+        <sys_id>05edb4d983a6125000d5ccc0deaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ArtificialDeveloper WORK IN PROGRESS" source="x_snc_ad">1cdc1a16c3919a105a37f90705013102</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</sys_scope>
+        <sys_update_name>sys_kmf_crypto_caller_policy_05edb4d983a6125000d5ccc0deaad380</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-12-17 08:58:36</sys_updated_on>
+        <target_role/>
+        <target_scope display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</target_scope>
+        <target_script/>
+        <type>3</type>
+        <used>false</used>
+    </sys_kmf_crypto_caller_policy>
+</record_update>]]></payload>
+        <payload_hash>-1950166856</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>0bd16ca493b40310d194b4aa6aba1043</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-05-08 11:44:20</sys_created_on>
+        <sys_id>3fd1aca493b40310d194b4aa6aba103c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e0767235b0000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-08 11:44:20</sys_updated_on>
+        <type>Module Access Policy</type>
+        <update_guid>fbd1aca4bdb40310e5b4b042cecef93c</update_guid>
+        <update_guid_history>fbd1aca4bdb40310e5b4b042cecef93c:-1950166856</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-18 09:29:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_kmf_crypto_caller_policy">sys_kmf_crypto_caller_policy</sys_db_object>
+        <sys_id>11ee8e853fb842b982d5a339b00fd069</sys_id>
+        <sys_metadata>05edb4d983a6125000d5ccc0deaad380</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ArtificialDeveloper WORK IN PROGRESS" source="x_snc_ad">1cdc1a16c3919a105a37f90705013102</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ArtificialDeveloper WORK IN PROGRESS">1cdc1a16c3919a105a37f90705013102</sys_scope>
+        <sys_scope_delete display_value="">84c8d4d196714f5482125c05838012e4</sys_scope_delete>
+        <sys_update_name>sys_kmf_crypto_caller_policy_05edb4d983a6125000d5ccc0deaad380</sys_update_name>
+        <sys_update_version display_value="sys_kmf_crypto_caller_policy_05edb4d983a6125000d5ccc0deaad380">3fd1aca493b40310d194b4aa6aba103c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-18 09:29:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
